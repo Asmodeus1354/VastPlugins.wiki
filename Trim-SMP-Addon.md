@@ -37,6 +37,57 @@ To successfully install the Trim SMP add-on, follow these steps:
 
 Following these steps will ensure that both the Bliss SMP Addon and the Executable Items Plugin are correctly installed and configured on your server.
 
+# FAQ
+## How can everyone use the trims?
+Please follow these instructions to give everyone the permission to use the gems:
+1. You need to add [LuckPerms](https://luckperms.net/) to your server.
+2. Restart your server.
+3. Check if LuckPerms is installed by running `/pl` and make sure `LuckPerms` is green.
+4. Use the command `/lp group default permission set ei.item.* true` to give everyone the permission to use the gems
 
-## FAQ
+## How do I get the trims?
+1. Run the command `/ei editor`
+2. Check the renamed chests for the directory `Trim SMP`
+3. Click on it, and just `shift right click` to give to yourself!
+Or run the command `/ei editor give @p [Trim NAME]` (e.g: Ward)
+For example: `ei editor give @p Ward`
+
+## What are the recipes for each trim?
+The plugin does not include recipes! Consider downloading [CustomCrafting](https://www.spigotmc.org/resources/customcrafting-advanced-custom-recipe-plugin-1-17-1-1-20-6-free.55883/) and add it to your server! Please don't ask us for help and join there support if you need help! [Their discord server](https://discord.com/invite/qGhDTSr)
+
+## The trims are just random items!
+### Single Player
+Following these steps will successfully install and apply your new resource pack in Minecraft!
+1. **Open Minecraft.**
+2. **Access the Game Menu:**
+   - If you are currently in a Minecraft world, press 'Escape' to pause the game. If you are at the main menu, you can skip this step.
+3. **Navigate to Resource Packs:**
+   - Click the "Resource Packs" button. (If you do not see this option, go to "Options" first.)
+4. **Open the Resource Pack Folder:**
+   - Click the "Open Resource Pack Folder" button. This action will open the folder where Minecraft stores all texture packs. 
+   - If nothing happens, you may need to locate the folder manually. Depending on your operating system, the folder is located at:
+      - Windows: `%appdata%\.minecraft\resourcepacks`
+      - GNU/Linux: `~/.minecraft/resourcepacks` (This folder may be hidden in the Home directory)
+      - macOS: `~/Library/Application Support/minecraft/resourcepacks` (This folder may be hidden)
+5. **Place the Resource Pack:**
+   - You do not need to close Minecraft to place the resource pack in the open folder.
+6. **Select the Resource Pack:**
+   - After a few seconds, the resource pack will appear in Minecraft. Select it and click "Done."
+7. **Apply and Enjoy:**
+   - The resource pack is now applied. You can load your world and see the difference. If Minecraft did not update the resource pack, simply exit and reopen the resource packs screen.
+
+### Multiplayer
+Following these steps will successfully install and apply your new resource pack on your Minecraft Server using [MCPacks](https://mc-packs.net/)!
+1. Visit the [MCPacks Website](https://mc-packs.net/).
+2. Press `Choose File`, then select your resource pack file.
+![Picture](https://cdn.apexminecrafthosting.com/img/uploads/2022/06/30203627/ResourcePacks-Upload.png)
+3. Use the `Upload` button to process the pack.
+4. When complete, make note of the `Download URL` and `SHA-1 Hash`.
+![Picture](https://cdn.apexminecrafthosting.com/img/uploads/2022/06/30203638/ResourcePacks-Results.png)
+5. Install ForcePack [from Spigot](https://www.spigotmc.org/resources/forcepack.45439/) _(free)_
+6. Use [ForcePack Wiki](https://fortitude.islandearth.net/forcepack/installation) to install it correctly on your server
+  - If you want to install it on a Spiot/Paper server use the [ForcePack Wiki (Spigot/Paper)](https://fortitude.islandearth.net/forcepack/configuration#configuring-the-resource-pack-on-spigotpaper) to install it.
+  - If you want to install it on a Proxy use the [ForcePack Wiki (Proxy)](https://fortitude.islandearth.net/forcepack/configuration#configuring-the-resource-pack-on-a-proxy) to install it.
+7. Restart your server
+
 If you encounter any issues, [join our discord](https://discord.gg/gx2Y79wQk4) and [open a ticket here](https://discord.com/channels/1162779774893174884/1250855040168493067).
