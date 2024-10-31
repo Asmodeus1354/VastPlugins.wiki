@@ -27,12 +27,14 @@
 * [Installation _(free)_](https://github.com/Asmodeus1354/VastPlugins/wiki/Bliss-SMP-Addon#installation-free)
 * [Installation _(premium)_](https://github.com/Asmodeus1354/VastPlugins/wiki/Bliss-SMP-Addon#installation-premium)
 * [FAQ](https://github.com/Asmodeus1354/VastPlugins/wiki/Bliss-SMP-Addon#faq)
+   * [Install Resource Pack](https://github.com/Asmodeus1354/VastPlugins/wiki/Bliss-SMP-Addon#the-gems-are-just-carrots-on-a-stick)
 
 ### [Trim SMP Addon](https://github.com/Asmodeus1354/VastPlugins/wiki/Trim-SMP-Addon)
 * [Description](https://github.com/Asmodeus1354/VastPlugins/wiki/Trim-SMP-Addon#description)
 * [Configuration](https://github.com/Asmodeus1354/VastPlugins/wiki/Trim-SMP-Addon#configuration)
 * [Installation](https://github.com/Asmodeus1354/VastPlugins/wiki/Trim-SMP-Addon#installation)
 * [FAQ](https://github.com/Asmodeus1354/VastPlugins/wiki/Trim-SMP-Addon#faq)
+   * [Install Resource Pack](https://github.com/Asmodeus1354/VastPlugins/wiki/Trim-SMP-Addon#the-trims-are-just-random-items)
 
 ***
 ## | [Discord](https://discord.gg/gx2Y79wQk4)
