@@ -62,4 +62,29 @@ For example: `ei editor give @p Astra1_Gem`
 ## What are the recipes for each gem?
 The plugin does not include recipes! Consider downloading [CustomCrafting](https://www.spigotmc.org/resources/customcrafting-advanced-custom-recipe-plugin-1-17-1-1-20-6-free.55883/) and add it to your server! Please don't ask us for help and join there support if you need help! [Their discord server](https://discord.com/invite/qGhDTSr)
 
+## The gems are just carrots on a stick!
+### Single Player
+Here’s the formatted version of your text:
+
+## Resource Pack Installation Instructions
+
+1. **Open Minecraft.**
+2. **Access the Game Menu:**
+   - If you are currently in a Minecraft world, press 'Escape' to pause the game. If you are at the main menu, you can skip this step.
+3. **Navigate to Resource Packs:**
+   - Click the "Resource Packs" button. (If you do not see this option, go to "Options" first.)
+4. **Open the Resource Pack Folder:**
+   - Click the "Open Resource Pack Folder" button. This action will open the folder where Minecraft stores all texture packs. 
+   - If nothing happens, you may need to locate the folder manually. Depending on your operating system, the folder is located at:
+      - Windows: `%appdata%\.minecraft\resourcepacks`
+      - GNU/Linux: `~/.minecraft/resourcepacks` (This folder may be hidden in the Home directory)
+      - macOS: `~/Library/Application Support/minecraft/resourcepacks` (This folder may be hidden)
+5. **Place the Resource Pack:**
+   - You do not need to close Minecraft to place the resource pack in the open folder.
+6. **Select the Resource Pack:**
+   - After a few seconds, the resource pack will appear in Minecraft. Select it and click "Done."
+7. **Apply and Enjoy:**
+   - The resource pack is now applied. You can load your world and see the difference. If Minecraft did not update the resource pack, simply exit and reopen the resource packs screen.
+Following these steps will successfully install and apply your new resource pack in Minecraft!
+
 If you encounter any issues, [join our discord](https://discord.gg/gx2Y79wQk4) and [open a ticket here](https://discord.com/channels/1162779774893174884/1250855040168493067).
