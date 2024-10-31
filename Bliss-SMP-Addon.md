@@ -2,6 +2,7 @@
 Each new player receives a custom item upon spawning, which they can use by left- or right-clicking to obtain a random gem.
 Currently, there is no crafting system for the Trader or Upgrader; instead, I have implemented the Shopkeepers plugin to enable players to purchase these items directly.
 Additionally, I have designated specific Upgraders for particular gems (e.g., Astra Gem Upgrader) to enhance the gameplay experience.
+>  This is NOT the real Bliss SMP plugin, it is a fanmade addon which uses the plugin ExecutableItems Premium to function. Also the abilities are not exactly the same and there is NO energy system allowing players to have infinite lives, however you can change this if you want. And finally this addon was made by Asmodeus and profsheep.
 
 # Configuration
 To modify the configuration of a gem, please refer to the [ExecutableItems wiki](https://docs.ssomar.com/executableitems/information-ei). Alternatively, you can join our [Discord server](https://discord.gg/gx2Y79wQk4) for assistance, and our team will be happy to help you.
