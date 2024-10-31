@@ -14,7 +14,7 @@ This wiki is the central hub for all documentation related to our Minecraft plug
   Disables potions tipped arrows, and effect commands; highly customizable and lightweight. 【[ᴅᴏᴡɴʟᴏᴀᴅ](https://www.spigotmc.org/resources/disable-effects.119017/)】
 
 - **[Bliss SMP Addon](https://github.com/Asmodeus1354/VastPlugins/wiki/Bliss-SMP-Addon)**  
-  A Fanmade Bliss SMP plugin that works! 【[ᴅᴏᴡɴʟᴏᴀᴅ](https://www.spigotmc.org/resources/bliss-smp-plugin-spigot-paper.113775/)】
+  A Fanmade Bliss SMP plugin that works! 【[ᴅᴏᴡɴʟᴏᴀᴅ ғʀᴇᴇ](https://www.spigotmc.org/resources/bliss-smp-plugin-spigot-paper.113775/)】【[ᴅᴏᴡɴʟᴏᴀᴅ ᴘʀᴇᴍɪᴜᴍ](https://builtbybit.com/resources/premium-bliss-smp-addon-config.41609/)】
 
 - **[Trim SMP Addon](https://github.com/Asmodeus1354/VastPlugins/wiki/Trim-SMP-Addon)**  
   Combine Swords with Trims to unlock special weapons with magical abilities (with textures) 【[ᴅᴏᴡɴʟᴏᴀᴅ](https://www.spigotmc.org/resources/trim-smp-plugin-adapted-by-profsheep.115223/)】
