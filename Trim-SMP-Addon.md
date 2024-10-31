@@ -1,5 +1,5 @@
 # Description
-\<comming soon\>
+\<coming soon\>
 
 # Configuration
 To modify the configuration of a trim, please refer to the [ExecutableItems wiki](https://docs.ssomar.com/executableitems/information-ei). Alternatively, you can join our [Discord server](https://discord.gg/gx2Y79wQk4) for assistance, and our team will be happy to help you.
