@@ -4,9 +4,7 @@ Enhance your Minecraft server with robust teleportation controls and protection 
 # Documentation
 Configuring restrictions and permissions for teleport actions
 
-## Default Settings
-Settings to restrict player actions, including teleport limitations in spectator mode and world-specific restrictions.
-### Spectator Settings
+## Spectator Settings
 - **disable_spectator_teleport:** `true`  
   Disables teleportation in spectator mode without the specified bypass permission.
 - **bypass_permission:** `at.bypass.spectator` 
@@ -16,7 +14,7 @@ Settings to restrict player actions, including teleport limitations in spectator
 - **log:** `true`  
   Logs each denied spectator teleport attempt to the console.
 
-### World Teleportation Restrictions
+## World Teleportation Restrictions
 - **disable_teleport_in_worlds:**  
   A list of worlds where teleportation is restricted. Example:  
   - `world_name_here`
@@ -27,6 +25,6 @@ Settings to restrict player actions, including teleport limitations in spectator
 - **log:** `true`  
   Logs each denied world teleport attempt to the console.
 
-### General Teleport Logging
+## General Teleport Logging
 - **log_all_teleports:** `true`  
   Logs every teleport event, detailing the player’s previous and new coordinates.
