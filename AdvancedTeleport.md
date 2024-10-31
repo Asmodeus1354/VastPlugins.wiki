@@ -44,3 +44,26 @@ worlds:
 # Logs every teleport event with the player’s previous and new coordinates
 log_all_teleports: true
 ```
+
+# Installation
+To successfully install the AdvancedTeleport plugin, follow these steps:
+
+## Step 1: Download the Plugin
+- Obtain the latest version of the AdvancedTeleport plugin .jar file from the [releases page](https://www.spigotmc.org/resources/advancedteleport.120417/).
+
+## Step 2: Place the File
+- Move the downloaded .jar file into your server's `plugins` folder.  
+  - The path typically looks like this: `/container/plugins/`
+
+## Step 3: Restart the Server
+- Restart your Minecraft server to load the new plugin. This can usually be done by using the following command in your server console: `restart`
+Alternatively, you can stop the server and start it again manually.
+
+## Step 4: Verify Installation
+- Check if your server loaded the plugin. Run in your server console: `pl` or `plugins` and check if `AdvancedTeleport` is green.
+
+## Step 5: Configure the Plugin
+- Open the `config.yml` in the `AdvancedTeleport` folder within the `plugins` directory. 
+  - The path typically looks like this: `/container/plugins/AdvancedTeleport`
+- Configure the plugin as desired to tailor the plugin to your server's needs. [Default file]()
+
