@@ -21,4 +21,4 @@ This wiki serves as the central hub for all documentation related to our Minecra
 
 ## Getting Started
 
-To start using these plugins, explore each plugin’s documentation page for setup instructions, configuration options, and usage tips. If you encounter any issues, [join our discord](https://discord.gg/gx2Y79wQk4) and [open a ticket here](https://discord.com/channels/1162779774893174884/1250855040168493067].
+To start using these plugins, explore each plugin’s documentation page for setup instructions, configuration options, and usage tips. If you encounter any issues, [join our discord](https://discord.gg/gx2Y79wQk4) and [open a ticket here](https://discord.com/channels/1162779774893174884/1250855040168493067).
