@@ -18,10 +18,12 @@
 * [Configuration](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/DisableEffects#configuration)
 * [Installation](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/DisableEffects#installation)
 * [FAQ](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/DisableEffects#faq)
+
 ### [Bliss SMP Addon](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/Bliss-SMP-Addon)
 * [Description](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/Bliss-SMP-Addon#description)
 * [Configuration](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/Bliss-SMP-Addon#configuration)
-* [Installation](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/Bliss-SMP-Addon#installation)
+* [Installation _(free)_](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/Bliss-SMP-Addon#installation-free)
+* [Installation _(premium)_](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/Bliss-SMP-Addon#installation-premium)
 * [FAQ](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/Bliss-SMP-Addon#faq)
 
 ### [Trim SMP Addon](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/Trim-SMP-Addon)
