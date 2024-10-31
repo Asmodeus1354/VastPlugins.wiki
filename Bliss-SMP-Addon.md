@@ -40,5 +40,26 @@ To successfully install the Bliss SMP addon, follow these steps:
 Following these steps will ensure that both the Bliss SMP Addon and the Executable Items Plugin are correctly installed and configured on your server.
 
 
-## FAQ
+# FAQ
+## How can everyone use the gems?
+Please follow these instructions to give everyone the permission to use the gems:
+1. You need to add [LuckPerms](https://luckperms.net/) to your server.
+2. Restart your server.
+3. Check if LuckPerms is installed by running `/pl` and make sure `LuckPerms` is green.
+4. Use the command `/lp group default permission set ei.item.* true` to give everyone the permission to use the gems
+
+## Some abilities aren't working!
+If you using the free version of the bliss addon on spigot you can have some troubles with the newer versions from 1.20.4, consider using a server version lower than that.
+If you are using the premium addon please ping `profsheep` or `asmodeus` on [our discord server](https://discord.gg/gx2Y79wQk4)!
+
+## How do I get the items?
+1. Run the command `/ei editor`
+2. Check the renamed chests for the directory `BlissSMP`
+3. Click on it, and just `shift right click` to give to yourself!
+Or run the command `/ei editor give @p [GEM NAME]` (e.g: Astra1_Gem)
+For example: `ei editor give @p Astra1_Gem`
+
+## What are the recipes for each gem?
+The plugin does not include recipes! Consider downloading [CustomCrafting](https://www.spigotmc.org/resources/customcrafting-advanced-custom-recipe-plugin-1-17-1-1-20-6-free.55883/) and add it to your server! Please don't ask us for help and join there support if you need help! [Their discord server](https://discord.com/invite/qGhDTSr)
+
 If you encounter any issues, [join our discord](https://discord.gg/gx2Y79wQk4) and [open a ticket here](https://discord.com/channels/1162779774893174884/1250855040168493067).
