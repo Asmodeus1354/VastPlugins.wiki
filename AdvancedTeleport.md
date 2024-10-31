@@ -9,9 +9,9 @@ Settings to restrict player actions, including teleport limitations in spectator
 ### Spectator Settings
 - **disable_spectator_teleport:** `true`  
   Disables teleportation in spectator mode without the specified bypass permission.
-- **bypass_permission:** "at.bypass.spectator"  
+- **bypass_permission:** `at.bypass.spectator` 
   Grants permission to bypass spectator teleport restrictions.
-- **error_message:** "§cYou are not allowed to teleport in spectator mode."  
+- **error_message:** `§cYou are not allowed to teleport in spectator mode.`
   Displays this message when teleporting in spectator mode is denied.
 - **log:** `true`  
   Logs each denied spectator teleport attempt to the console.
@@ -19,10 +19,10 @@ Settings to restrict player actions, including teleport limitations in spectator
 ### World Teleportation Restrictions
 - **disable_teleport_in_worlds:**  
   A list of worlds where teleportation is restricted. Example:  
-  - world_name_here
-- **bypass_permission:** "at.bypass.world"  
+  - `world_name_here`
+- **bypass_permission:** `at.bypass.world`
   Grants permission to bypass world teleport restrictions.
-- **error_message:** "§cYou are not allowed to teleport to this world."  
+- **error_message:** `§cYou are not allowed to teleport to this world.`
   Displays this message when teleporting to restricted worlds is denied.
 - **log:** `true`  
   Logs each denied world teleport attempt to the console.
