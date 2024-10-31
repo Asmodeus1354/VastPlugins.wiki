@@ -1,6 +1,6 @@
-# Welcome to the Plugin Documentation
-
+# Welcome to the Odyssey Plugins
 This wiki serves as the central hub for all documentation related to our Minecraft plugins. Each section provides detailed guides, configurations, and examples to help you integrate and use these plugins effectively on your server.
+> Founders: Asmodeus, Profsheep
 
 ## Available Plugins
 
