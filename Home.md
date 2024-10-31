@@ -1,1 +1,24 @@
-Welcome to the OdysseyPlugins wiki!
+# Welcome to the Plugin Documentation
+
+This wiki serves as the central hub for all documentation related to our Minecraft plugins. Each section provides detailed guides, configurations, and examples to help you integrate and use these plugins effectively on your server.
+
+## Available Plugins
+
+- **[AdvancedTeleport](AdvancedTeleport)**  
+  Lightweight plugin lets you modify player teleport 
+
+- **[DisableCraftingRecipe](DisableCraftingRecipe)**  
+  Lightweight plugin disabling crafting recipes 
+
+- **[DisableEffects](DisableEffects)**  
+  Disables potions, tipped arrows, and effect commands; highly customizable and lightweight. 
+
+- **[Bliss SMP Addon](Bliss-SMP-Addon)**  
+  A Fanmade Bliss SMP plugin which works!
+
+- **[Trim SMP Addon](Trim-SMP-Addon)**  
+  Combine Swords with Trims to unlock special weapons with magical abilities (with textures)
+
+## Getting Started
+
+To start using these plugins, explore each plugin’s documentation page for setup instructions, configuration options, and usage tips. If you encounter any issues, [join our discord](https://discord.gg/gx2Y79wQk4) and [open a ticket here](https://discord.com/channels/1162779774893174884/1250855040168493067].
