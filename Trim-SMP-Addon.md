@@ -1,5 +1,6 @@
 # Description
 \<coming soon\>
+> This plugin is NOT the real Trim SMP plugin, i made the abilities and textures myself (with a little help). 
 
 # Configuration
 To modify the configuration of a trim, please refer to the [ExecutableItems wiki](https://docs.ssomar.com/executableitems/information-ei). Alternatively, you can join our [Discord server](https://discord.gg/gx2Y79wQk4) for assistance, and our team will be happy to help you.
