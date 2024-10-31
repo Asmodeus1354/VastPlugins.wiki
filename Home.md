@@ -5,8 +5,7 @@ This wiki serves as the central hub for all documentation related to our Minecra
 ## Available Plugins
 
 - **[AdvancedTeleport](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/AdvancedTeleport)**  
-  Lightweight plugin lets you modify player teleport [【ᴅᴏᴡɴʟᴏᴀᴅ】](https://www.spigotmc.org/resources/advancedteleport.120417/)
-
+  Lightweight plugin lets you modify player teleport 【[ᴅᴏᴡɴʟᴏᴀᴅ](https://www.spigotmc.org/resources/advancedteleport.120417/)】
 - **[DisableCraftingRecipe](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/DisableCraftingRecipe)**  
   Lightweight plugin disabling crafting recipes 
 
