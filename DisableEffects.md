@@ -83,7 +83,7 @@ Alternatively, you can stop the server and start it again manually.
 ## Step 5: Configure the Plugin
 - Open the `config.yml` in the `DisableEffects` folder within the `plugins` directory. 
   - The path typically looks like this: `/container/plugins/DisableEffects`
-- Configure the plugin as desired to tailor the plugin to your server's needs. [Default file](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/DisableEffects#configuration)
+- Configure the plugin as desired to tailor the plugin to your server's needs. [Default file](https://github.com/Asmodeus1354/VastPlugins/wiki/DisableEffects#configuration)
 ***
 # FAQ
 If you encounter any issues, [join our discord](https://discord.gg/gx2Y79wQk4) and [open a ticket here](https://discord.com/channels/1162779774893174884/1250855040168493067).
