@@ -7,7 +7,7 @@ Additionally, I have designated specific Upgraders for particular gems (e.g., As
 To modify the configuration of a gem, please refer to the [ExecutableItems wiki](https://docs.ssomar.com/executableitems/information-ei). Alternatively, you can join our [Discord server](https://discord.gg/gx2Y79wQk4) for assistance, and our team will be happy to help you.
 
 # Installation
-To successfully install the AdvancedTeleport plugin, follow these steps:
+To successfully install the Bliss SMP addon, follow these steps:
 
 ## Step 1: **Download the Addons:**
    - Download the Bliss SMP Addon from the following link: [Bliss SMP Plugin](https://www.spigotmc.org/resources/bliss-smp-plugin-spigot-paper.113775/).
