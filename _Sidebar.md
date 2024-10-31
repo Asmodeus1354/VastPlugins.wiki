@@ -1,4 +1,5 @@
 ## | [Home](https://github.com/Asmodeus1354/OdysseyPlugins/wiki)
+## | [Discord](https://discord.gg/gx2Y79wQk4)
 ***
 ## | [Plugins](https://github.com/Asmodeus1354/OdysseyPlugins/wiki#available-plugins)
 ### [AdvancedTeleport](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/AdvancedTeleport)
