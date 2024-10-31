@@ -1,6 +1,6 @@
 # Description
 Enhance your Minecraft server with robust teleportation controls and protection settings! This plugin allows you to restrict teleportation in spectator mode and specified worlds while providing customizable permissions and error messages. Effortlessly manage player actions and log teleport attempts for improved server security and player experience.
-
+***
 # Configuration
 Configuring restrictions and permissions for teleport actions
 
@@ -44,7 +44,7 @@ worlds:
 # Logs every teleport event with the player’s previous and new coordinates
 log_all_teleports: true
 ```
-
+***
 # Installation
 To successfully install the AdvancedTeleport plugin, follow these steps:
 
@@ -62,11 +62,11 @@ Alternatively, you can stop the server and start it again manually.
 ## Step 4: Verify Installation
 - Check if your server loaded the plugin. Run in your server console: `pl` or `plugins` and check if `AdvancedTeleport` is green.
 
-### Step 5: Configure the Plugin
+## Step 5: Configure the Plugin
 - Open the `config.yml` in the `AdvancedTeleport` folder within the `plugins` directory. 
   - The path typically looks like this: `/container/plugins/AdvancedTeleport`
 - Configure the plugin as desired to tailor the plugin to your server's needs. [Default file](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/AdvancedTeleport#configuration)
-
+***
 # FAQ
 If you encounter any issues, [join our discord](https://discord.gg/gx2Y79wQk4) and [open a ticket here](https://discord.com/channels/1162779774893174884/1250855040168493067).
 
