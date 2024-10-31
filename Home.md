@@ -4,19 +4,19 @@ This wiki serves as the central hub for all documentation related to our Minecra
 
 ## Available Plugins
 
-- **[AdvancedTeleport](AdvancedTeleport)**  
+- **[AdvancedTeleport](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/AdvancedTeleport)**  
   Lightweight plugin lets you modify player teleport 
 
-- **[DisableCraftingRecipe](DisableCraftingRecipe)**  
+- **[DisableCraftingRecipe](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/DisableCraftingRecipe)**  
   Lightweight plugin disabling crafting recipes 
 
-- **[DisableEffects](DisableEffects)**  
+- **[DisableEffects](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/DisableEffects)**  
   Disables potions, tipped arrows, and effect commands; highly customizable and lightweight. 
 
-- **[Bliss SMP Addon](Bliss-SMP-Addon)**  
+- **[Bliss SMP Addon](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/BlissSMPAddon)**  
   A Fanmade Bliss SMP plugin which works!
 
-- **[Trim SMP Addon](Trim-SMP-Addon)**  
+- **[Trim SMP Addon](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/TrimSMPAddon)**  
   Combine Swords with Trims to unlock special weapons with magical abilities (with textures)
 
 ## Getting Started
