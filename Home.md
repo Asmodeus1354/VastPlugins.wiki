@@ -1,7 +1,9 @@
 # Welcome to the VAST Plugins
-This wiki serves as the central hub for all documentation related to our Minecraft plugins. Each section provides detailed guides, configurations, and examples to help you integrate and use these plugins effectively on your server.
+This wiki is the central hub for all documentation related to our Minecraft plugins. Each section provides detailed guides, configurations, and examples to help you integrate and use these plugins effectively on your server.
 > Founders: Asmodeus, Profsheep
+***
 
+# Available Plugins
 - **[AdvancedTeleport](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedTeleport)**  
   Lightweight plugin lets you modify player teleport 【[ᴅᴏᴡɴʟᴏᴀᴅ](https://www.spigotmc.org/resources/advancedteleport.120417/)】
 
@@ -9,10 +11,10 @@ This wiki serves as the central hub for all documentation related to our Minecra
   Lightweight plugin disabling crafting recipes 【[ᴅᴏᴡɴʟᴏᴀᴅ](https://www.spigotmc.org/resources/disablecraftingrecipe.119563/)】
 
 - **[DisableEffects](https://github.com/Asmodeus1354/VastPlugins/wiki/DisableEffects)**  
-  Disables potions, tipped arrows, and effect commands; highly customizable and lightweight. 【[ᴅᴏᴡɴʟᴏᴀᴅ](https://www.spigotmc.org/resources/disable-effects.119017/)】
+  Disables potions tipped arrows, and effect commands; highly customizable and lightweight. 【[ᴅᴏᴡɴʟᴏᴀᴅ](https://www.spigotmc.org/resources/disable-effects.119017/)】
 
 - **[Bliss SMP Addon](https://github.com/Asmodeus1354/VastPlugins/wiki/Bliss-SMP-Addon)**  
-  A Fanmade Bliss SMP plugin which works! 【[ᴅᴏᴡɴʟᴏᴀᴅ](https://www.spigotmc.org/resources/bliss-smp-plugin-spigot-paper.113775/)】
+  A Fanmade Bliss SMP plugin that works! 【[ᴅᴏᴡɴʟᴏᴀᴅ](https://www.spigotmc.org/resources/bliss-smp-plugin-spigot-paper.113775/)】
 
 - **[Trim SMP Addon](https://github.com/Asmodeus1354/VastPlugins/wiki/Trim-SMP-Addon)**  
   Combine Swords with Trims to unlock special weapons with magical abilities (with textures) 【[ᴅᴏᴡɴʟᴏᴀᴅ](https://www.spigotmc.org/resources/trim-smp-plugin-adapted-by-profsheep.115223/)】
