@@ -3,7 +3,7 @@ This wiki is the central hub for all documentation related to our Minecraft plug
 > Founders: Asmodeus, Profsheep
 ***
 
-# Available Plugins
+## Available Plugins
 - **[AdvancedTeleport](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedTeleport)**  
   Lightweight plugin lets you modify player teleport 【[ᴅᴏᴡɴʟᴏᴀᴅ](https://www.spigotmc.org/resources/advancedteleport.120417/)】
 
@@ -18,7 +18,7 @@ This wiki is the central hub for all documentation related to our Minecraft plug
 
 - **[Trim SMP Addon](https://github.com/Asmodeus1354/VastPlugins/wiki/Trim-SMP-Addon)**  
   Combine Swords with Trims to unlock special weapons with magical abilities (with textures) 【[ᴅᴏᴡɴʟᴏᴀᴅ](https://www.spigotmc.org/resources/trim-smp-plugin-adapted-by-profsheep.115223/)】
-
+***
 ## Getting Started
 
 To start using these plugins, explore each plugin’s documentation page for setup instructions, configuration options, and usage tips. If you encounter any issues, [join our discord](https://discord.gg/gx2Y79wQk4) and [open a ticket here](https://discord.com/channels/1162779774893174884/1250855040168493067).
