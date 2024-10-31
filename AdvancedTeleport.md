@@ -42,4 +42,5 @@ worlds:
 
 # General Teleport Logging
 # Logs every teleport event with the player’s previous and new coordinates
-log_all_teleports: true```
+log_all_teleports: true
+```
