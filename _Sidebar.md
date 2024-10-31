@@ -24,4 +24,4 @@
 * [FAQ](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/Trim-SMP-Addon#faq)
 ***
 ## | [Discord](https://discord.gg/gx2Y79wQk4)
-### [Ticket Channels](https://discord.com/channels/1162779774893174884/1250855040168493067)
+### [Create a ticket](https://discord.com/channels/1162779774893174884/1250855040168493067)
