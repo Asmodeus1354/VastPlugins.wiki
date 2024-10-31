@@ -13,10 +13,10 @@ This wiki serves as the central hub for all documentation related to our Minecra
 - **[DisableEffects](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/DisableEffects)**  
   Disables potions, tipped arrows, and effect commands; highly customizable and lightweight. 
 
-- **[Bliss SMP Addon](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/BlissSMPAddon)**  
+- **[Bliss SMP Addon](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/Bliss-SMP-Addon)**  
   A Fanmade Bliss SMP plugin which works!
 
-- **[Trim SMP Addon](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/TrimSMPAddon)**  
+- **[Trim SMP Addon](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/Trim-SMP-Addon)**  
   Combine Swords with Trims to unlock special weapons with magical abilities (with textures)
 
 ## Getting Started
