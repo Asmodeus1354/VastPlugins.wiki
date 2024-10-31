@@ -4,27 +4,41 @@ Enhance your Minecraft server with robust teleportation controls and protection 
 # Documentation
 Configuring restrictions and permissions for teleport actions
 
-## Spectator Settings
-- **disable_spectator_teleport:** `true`  
-  Disables teleportation in spectator mode without the specified bypass permission.
-- **bypass_permission:** `at.bypass.spectator` 
-  Grants permission to bypass spectator teleport restrictions.
-- **error_message:** `§cYou are not allowed to teleport in spectator mode.`
-  Displays this message when teleporting in spectator mode is denied.
-- **log:** `true`  
-  Logs each denied spectator teleport attempt to the console.
+`############################################################`
+`# +------------------------------------------------------+ #`
+`# |                  Teleport Settings                   | #`
+`# +------------------------------------------------------+ #`
+`############################################################`
 
-## World Teleportation Restrictions
-- **disable_teleport_in_worlds:**  
-  A list of worlds where teleportation is restricted. Example:  
-  - `world_name_here`
-- **bypass_permission:** `at.bypass.world`
-  Grants permission to bypass world teleport restrictions.
-- **error_message:** `§cYou are not allowed to teleport to this world.`
-  Displays this message when teleporting to restricted worlds is denied.
-- **log:** `true`  
-  Logs each denied world teleport attempt to the console.
+`# Spectator Settings`
+`spectator:`
+  `# Disable teleportation in spectator mode`
+  `disable_spectator_teleport: true`
+  
+  `# Permission to bypass spectator teleport restriction`
+  `bypass_permission: "at.bypass.spectator"`
+  
+  `# Error message shown when teleportation in spectator mode is denied`
+  `error_message: "§cYou are not allowed to teleport in spectator mode."`
+  
+  `# Log each denied spectator teleport attempt to console`
+  `log: true`
 
-## General Teleport Logging
-- **log_all_teleports:** `true`  
-  Logs every teleport event, detailing the player’s previous and new coordinates.
+`# World Teleportation Restrictions`
+`worlds:`
+  `# List of worlds where teleportation is restricted`
+  `disable_teleport_in_worlds:`
+  `#- world_name_here`
+
+  `# Permission to bypass world teleport restriction`
+  `bypass_permission: "at.bypass.world"`
+  
+  `# Error message shown when teleportation to restricted world is denied`
+  `error_message: "§cYou are not allowed to teleport to this world."`
+  
+  `# Log each denied world teleport attempt to console`
+  `log: true`
+
+`# General Teleport Logging`
+`# Logs every teleport event with the player’s previous and new coordinates`
+`log_all_teleports: true`
