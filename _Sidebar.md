@@ -16,3 +16,5 @@
 ### [Trim SMP Addon](Trim-SMP-Addon)
 * [How to install](HI)
 * [Questions](s)
+***
+## | [Discord]()
