@@ -2,6 +2,8 @@
 ***
 ## Plugins
 [AdvancedTeleport](AdvancedTeleport)
+* [How to install](HI)
+* [Questions](s)
 [DisableCraftingRecipe](DisableCraftingRecipe)
 * [How to install](HI)
 * [Questions](s)
