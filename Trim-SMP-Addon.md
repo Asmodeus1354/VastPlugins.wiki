@@ -2,8 +2,12 @@
 \<coming soon\>
 > This plugin is NOT the real Trim SMP plugin, i made the abilities and textures myself (with a little help). 
 
+***
+
 # Configuration
 To modify the configuration of a trim, please refer to the [ExecutableItems wiki](https://docs.ssomar.com/executableitems/information-ei). Alternatively, you can join our [Discord server](https://discord.gg/gx2Y79wQk4) for assistance, and our team will be happy to help you.
+
+***
 
 # Installation
 To successfully install the Trim SMP add-on, follow these steps:
@@ -37,6 +41,8 @@ To successfully install the Trim SMP add-on, follow these steps:
    - Restart your server to complete the installation process.
 
 Following these steps will ensure that both the Bliss SMP Addon and the Executable Items Plugin are correctly installed and configured on your server.
+
+***
 
 # FAQ
 ## How can everyone use the trims?
