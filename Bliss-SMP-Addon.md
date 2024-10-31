@@ -6,7 +6,7 @@ Additionally, I have designated specific Upgraders for particular gems (e.g., As
 # Configuration
 To modify the configuration of a gem, please refer to the [ExecutableItems wiki](https://docs.ssomar.com/executableitems/information-ei). Alternatively, you can join our [Discord server](https://discord.gg/gx2Y79wQk4) for assistance, and our team will be happy to help you.
 
-# Installation
+# Installation _(Free)_
 To successfully install the Bliss SMP addon, follow these steps:
 
 ## Step 1: **Download the Addons:**
@@ -39,6 +39,38 @@ To successfully install the Bliss SMP addon, follow these steps:
 
 Following these steps will ensure that both the Bliss SMP Addon and the Executable Items Plugin are correctly installed and configured on your server.
 
+# Installation _(Premium)_
+To successfully install the Bliss SMP premium addon, follow these steps:
+
+## Step 1: **Download the Addons:**
+   - Download the Bliss SMP Premium Addon from the following link: [Bliss SMP Premium Plugin](https://builtbybit.com/resources/premium-bliss-smp-addon-config.41609/).
+   - Download the Executable Items Plugin from this link: [Executable Items Plugin](https://www.spigotmc.org/resources/⚔%EF%B8%8F-executableitems-⭐-custom-tools-weapons-armor-set-potions-mmo-items-vouchers-cosmetics-⭐.83070/). Make sure to use Version 4.4.
+
+## Step 2: **Place the Executable Items Plugin:**
+   - Move the Executable Items .jar file into your server's `plugins` folder.
+
+## Step 3: **Start Your Server:**
+   - Launch your server to load the plugins.
+
+## Step 4: **Verify Plugin Installation:**
+   - Check if Executable Items is loaded correctly by using the command `/pl`. Ensure that ExecutableItems is displayed in green. If it is not, visit the [Executable Items support page](https://docs.ssomar.com/executableitems/information-ei) for assistance.
+
+## Step 5: **Prepare the Executable Items Folder:**
+   - Navigate to the generated Executable Items folder.
+
+## Step 6: **Extract the Bliss SMP premium addon:**
+   - Extract the [BlissSMP-Plugin-Addon 1.X] from the downloaded zip file. For guidance on extraction, refer to the following links:  
+     - [Click here for Windows](https://support.microsoft.com/en-us/windows/zip-and-unzip-files-f6dde0a7-0fec-8294-e1d3-703ed85e7ebc)  
+     - [Click here for Linux](https://linuxize.com/post/how-to-unzip-files-in-linux/)  
+     - [Click here for Mac](https://www.parallels.com/blogs/zip-mac/)
+
+## Step 7: **Place the Extracted Files:**
+   - Move the extracted files into the `ExecutableItems/Items` directory.
+
+## Step 8: **Restart Your Server:**
+   - Restart your server to complete the installation process.
+
+Following these steps will ensure that both the Bliss SMP premium addon and the Executable Items Plugin are correctly installed and configured on your server.
 
 # FAQ
 ## How can everyone use the gems?
