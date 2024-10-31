@@ -1,3 +1,4 @@
+![VAST Logo](https://media.discordapp.net/attachments/1252784252085604352/1301610904118497411/logo_klein.png?ex=67251b1e&is=6723c99e&hm=6ffff6a616dea725f229e70036e4563307f6c2fefa9311ebbab8f9e48d923fe6&=&format=webp&quality=lossless&width=110&height=112)
 ## | [Home](https://github.com/Asmodeus1354/OdysseyPlugins/wiki)
 ## | [Discord](https://discord.gg/gx2Y79wQk4)
 ***
