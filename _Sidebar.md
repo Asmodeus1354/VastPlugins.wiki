@@ -2,11 +2,9 @@
 ***
 ## | [Plugins](https://github.com/Asmodeus1354/OdysseyPlugins/wiki#available-plugins)
 ### [AdvancedTeleport](AdvancedTeleport)
-> [Configuration](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/AdvancedTeleport#configuration)
-
-> [Installation](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/AdvancedTeleport#installation)
-
-> [FAQ](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/AdvancedTeleport#faq)
+* [Configuration](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/AdvancedTeleport#configuration)
+* [Installation](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/AdvancedTeleport#installation)
+* [FAQ](https://github.com/Asmodeus1354/OdysseyPlugins/wiki/AdvancedTeleport#faq)
 
 ### [DisableCraftingRecipe](DisableCraftingRecipe)
 * [How to install](HI)
