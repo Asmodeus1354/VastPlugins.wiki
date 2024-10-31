@@ -4,8 +4,12 @@ Currently, there is no crafting system for the Trader or Upgrader; instead, I ha
 Additionally, I have designated specific Upgraders for particular gems (e.g., Astra Gem Upgrader) to enhance the gameplay experience.
 >  This is NOT the real Bliss SMP plugin, it is a fanmade addon which uses the plugin ExecutableItems Premium to function. Also the abilities are not exactly the same and there is NO energy system allowing players to have infinite lives, however you can change this if you want. And finally this addon was made by Asmodeus and profsheep.
 
+***
+
 # Configuration
 To modify the configuration of a gem, please refer to the [ExecutableItems wiki](https://docs.ssomar.com/executableitems/information-ei). Alternatively, you can join our [Discord server](https://discord.gg/gx2Y79wQk4) for assistance, and our team will be happy to help you.
+
+***
 
 # Installation _(Free)_
 To successfully install the Bliss SMP addon, follow these steps:
@@ -40,6 +44,8 @@ To successfully install the Bliss SMP addon, follow these steps:
 
 Following these steps will ensure that both the Bliss SMP Addon and the Executable Items Plugin are correctly installed and configured on your server.
 
+***
+
 # Installation _(Premium)_
 To successfully install the Bliss SMP premium addon, follow these steps:
 
@@ -73,6 +79,7 @@ To successfully install the Bliss SMP premium addon, follow these steps:
 
 Following these steps will ensure that both the Bliss SMP premium addon and the Executable Items Plugin are correctly installed and configured on your server.
 
+***
 # FAQ
 ## How can everyone use the gems?
 Please follow these instructions to give everyone the permission to use the gems:
