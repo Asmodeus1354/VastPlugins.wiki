@@ -1,3 +1,17 @@
+# Description
+Need a simple way to disable crafting recipes on your server? This lightweight plugin lets you easily block crafting recipes, helping you maintain control over what items players can create.
+
+# Configuration
+Configuring restrictions and permissions for crafting actions
+```
+# If you want to disable all crafting recipes
+disable_all: false
+
+# Disable a specific crafting recipes
+# without # in front!
+disable_recipe:
+  #- carrot_on_a_stick
+```
 
 # Installation
 To successfully install the DisableCraftingRecipe plugin, follow these steps:
