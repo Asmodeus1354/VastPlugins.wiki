@@ -64,10 +64,7 @@ The plugin does not include recipes! Consider downloading [CustomCrafting](https
 
 ## The gems are just carrots on a stick!
 ### Single Player
-Here’s the formatted version of your text:
-
-## Resource Pack Installation Instructions
-
+Following these steps will successfully install and apply your new resource pack in Minecraft!
 1. **Open Minecraft.**
 2. **Access the Game Menu:**
    - If you are currently in a Minecraft world, press 'Escape' to pause the game. If you are at the main menu, you can skip this step.
@@ -85,6 +82,19 @@ Here’s the formatted version of your text:
    - After a few seconds, the resource pack will appear in Minecraft. Select it and click "Done."
 7. **Apply and Enjoy:**
    - The resource pack is now applied. You can load your world and see the difference. If Minecraft did not update the resource pack, simply exit and reopen the resource packs screen.
-Following these steps will successfully install and apply your new resource pack in Minecraft!
+
+### Multiplayer
+Following these steps will successfully install and apply your new resource pack on your Minecraft Server using [MCPacks](https://mc-packs.net/)!
+1. Visit the [MCPacks Website](https://mc-packs.net/).
+2. Press `Choose File`, then select your resource pack file.
+![Picture](https://cdn.apexminecrafthosting.com/img/uploads/2022/06/30203627/ResourcePacks-Upload.png)
+3. Use the `Upload` button to process the pack.
+4. When complete, make note of the `Download URL` and `SHA-1 Hash`.
+![Picture](https://cdn.apexminecrafthosting.com/img/uploads/2022/06/30203638/ResourcePacks-Results.png)
+5. Install ForcePack [from Spigot](https://www.spigotmc.org/resources/forcepack.45439/) _(free)_
+6. Use [ForcePack Wiki](https://fortitude.islandearth.net/forcepack/installation) to install it correctly on your server
+  - If you want to install it on a Spiot/Paper server use the [ForcePack Wiki (Spigot/Paper)](https://fortitude.islandearth.net/forcepack/configuration#configuring-the-resource-pack-on-spigotpaper) to install it.
+  - If you want to install it on a Proxy use the [ForcePack Wiki (Proxy)](https://fortitude.islandearth.net/forcepack/configuration#configuring-the-resource-pack-on-a-proxy) to install it.
+7. Restart your server
 
 If you encounter any issues, [join our discord](https://discord.gg/gx2Y79wQk4) and [open a ticket here](https://discord.com/channels/1162779774893174884/1250855040168493067).
