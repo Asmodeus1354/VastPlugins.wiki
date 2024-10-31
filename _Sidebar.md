@@ -1,6 +1,6 @@
-## Home
+## | [Home]()
 ***
-## Plugins
+## | [Plugins]()
 ### [AdvancedTeleport](AdvancedTeleport)
 * [How to install](HI)
 * [Questions](s)
