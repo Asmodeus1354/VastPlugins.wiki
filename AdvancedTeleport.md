@@ -1,7 +1,7 @@
 # Description
 Enhance your Minecraft server with robust teleportation controls and protection settings! This plugin allows you to restrict teleportation in spectator mode and specified worlds while providing customizable permissions and error messages. Effortlessly manage player actions and log teleport attempts for improved server security and player experience.
 
-# Documentation
+# Configuration
 Configuring restrictions and permissions for teleport actions
 
 ```
