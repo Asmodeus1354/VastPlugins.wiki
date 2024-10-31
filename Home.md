@@ -1,4 +1,4 @@
-# ![VAST Logo](![grafik](https://media.discordapp.net/attachments/1252784252085604352/1301610904118497411/logo_klein.png?ex=67251b1e&is=6723c99e&hm=6ffff6a616dea725f229e70036e4563307f6c2fefa9311ebbab8f9e48d923fe6&=&format=webp&quality=lossless&width=110&height=112)Welcome to the VAST Plugins
+# ![VAST Logo](https://media.discordapp.net/attachments/1252784252085604352/1301611305924558928/logo_ganz_klein.png?ex=67251b7e&is=6723c9fe&hm=a887190417bdb04b238d9d129db40cda7ea5cd9a45022863bca80cce48f042c0&=&format=webp&quality=lossless&width=33&height=34) Welcome to the VAST Plugins
 This wiki serves as the central hub for all documentation related to our Minecraft plugins. Each section provides detailed guides, configurations, and examples to help you integrate and use these plugins effectively on your server.
 > Founders: Asmodeus, Profsheep
 
