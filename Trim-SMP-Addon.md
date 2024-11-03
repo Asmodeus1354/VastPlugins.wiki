@@ -99,4 +99,10 @@ Following these steps will successfully install and apply your new resource pack
   - If you want to install it on a Proxy use the [ForcePack Wiki (Proxy)](https://fortitude.islandearth.net/forcepack/configuration#configuring-the-resource-pack-on-a-proxy) to install it.
 7. Restart your server
 
+## The plugin doesn't work! I have an [Aternos Server](https://aternos.org)
+The plugin does *not* work on [Aternos Server](https://aternos.org). Please try *another* server host.
+> Why?
+> Aternos does not allow uploading files.
+> Read more in their Wiki [Uploading files and FTP access](https://support.aternos.org/hc/en-us/articles/360027235831-Uploading-files-and-FTP-access)
+
 If you encounter any issues, [join our discord](https://discord.gg/gx2Y79wQk4) and [open a ticket here](https://discord.com/channels/1162779774893174884/1250855040168493067).
