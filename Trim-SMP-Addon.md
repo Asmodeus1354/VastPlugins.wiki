@@ -11,8 +11,7 @@ To modify the configuration of a trim, please refer to the [ExecutableItems wiki
 
 # Installation
 To successfully install the Trim SMP add-on, follow these steps:
-> Warning
-> This will not work on [Aternos Servers](https://aternos.org)
+> WARNING: This will not work on [Aternos Servers](https://aternos.org)
 
 ## Step 1: **Download the Addons:**
    - Download the Trim SMP Addon from the following link: [Bliss SMP Plugin](https://www.spigotmc.org/resources/bliss-smp-plugin-spigot-paper.113775/).
@@ -101,7 +100,7 @@ Following these steps will successfully install and apply your new resource pack
 
 ## The plugin doesn't work! I have an [Aternos Server](https://aternos.org)
 The plugin does **not** work on [Aternos Server](https://aternos.org). Please try **another** server host.
-> Why?
+> WHY?
 > Aternos does not allow uploading files.
 > Read more in their Wiki [Uploading files and FTP access](https://support.aternos.org/hc/en-us/articles/360027235831-Uploading-files-and-FTP-access)
 
