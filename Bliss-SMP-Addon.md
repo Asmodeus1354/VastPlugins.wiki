@@ -13,8 +13,7 @@ To modify the configuration of a gem, please refer to the [ExecutableItems wiki]
 
 # Installation _(Free)_
 To successfully install the Bliss SMP addon, follow these steps:
-> WARNING
-
+> WARNING: 
 > This will not work on [Aternos Servers](https://aternos.org)
 
 ## Step 1: **Download the Addons:**
