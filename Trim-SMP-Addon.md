@@ -1,5 +1,5 @@
 # Description
-\<coming soon\>
+The Trim SMP Plugin Addon introduces unique custom swords with powerful abilities and exclusive textures, enhancing gameplay and adding variety to your server!
 > This plugin is NOT the real Trim SMP plugin, i made the abilities and textures myself (with a little help). 
 
 ***
