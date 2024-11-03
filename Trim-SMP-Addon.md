@@ -105,4 +105,5 @@ The plugin does **not** work on [Aternos Server](https://aternos.org). Please tr
 > Aternos does not allow uploading files.
 > Read more in their Wiki [Uploading files and FTP access](https://support.aternos.org/hc/en-us/articles/360027235831-Uploading-files-and-FTP-access)
 
+## Another Question?
 If you encounter any issues, [join our discord](https://discord.gg/gx2Y79wQk4) and [open a ticket here](https://discord.com/channels/1162779774893174884/1250855040168493067).
