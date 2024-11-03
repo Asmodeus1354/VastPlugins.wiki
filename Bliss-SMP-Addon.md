@@ -50,6 +50,8 @@ Following these steps will ensure that both the Bliss SMP Addon and the Executab
 
 # Installation _(Premium)_
 To successfully install the Bliss SMP premium addon, follow these steps:
+> Warning
+> This will not work on [Aternos Servers](https://aternos.org)
 
 ## Step 1: **Download the Addons:**
    - Download the Bliss SMP Premium Addon from the following link: [Bliss SMP Premium Plugin](https://builtbybit.com/resources/premium-bliss-smp-addon-config.41609/).
@@ -139,4 +141,12 @@ Following these steps will successfully install and apply your new resource pack
   - If you want to install it on a Proxy use the [ForcePack Wiki (Proxy)](https://fortitude.islandearth.net/forcepack/configuration#configuring-the-resource-pack-on-a-proxy) to install it.
 7. Restart your server
 
+
+## The plugin doesn't work! I have an [Aternos Server](https://aternos.org)
+The plugin does **not** work on [Aternos Server](https://aternos.org). Please try **another** server host.
+> Why?
+> Aternos does not allow uploading files.
+> Read more in their Wiki [Uploading files and FTP access](https://support.aternos.org/hc/en-us/articles/360027235831-Uploading-files-and-FTP-access)
+
+## Another Question?
 If you encounter any issues, [join our discord](https://discord.gg/gx2Y79wQk4) and [open a ticket here](https://discord.com/channels/1162779774893174884/1250855040168493067).
