@@ -100,7 +100,7 @@ Following these steps will successfully install and apply your new resource pack
 7. Restart your server
 
 ## The plugin doesn't work! I have an [Aternos Server](https://aternos.org)
-The plugin does *not* work on [Aternos Server](https://aternos.org). Please try *another* server host.
+The plugin does **not** work on [Aternos Server](https://aternos.org). Please try **another** server host.
 > Why?
 > Aternos does not allow uploading files.
 > Read more in their Wiki [Uploading files and FTP access](https://support.aternos.org/hc/en-us/articles/360027235831-Uploading-files-and-FTP-access)
