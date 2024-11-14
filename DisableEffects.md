@@ -44,6 +44,7 @@ return_potion_on_error: true
 # - arrow: Allow or deny shooting tipped arrows (PLAYER)
 # - dispenser: Allow or deny using dispensers for potions or arrows (DISPENSER)
 # - drink: Allow or deny drinking potions (PLAYER)
+# - brew: Allow or deny brewing a potion effect (all)
 # Optional settings:
 # - apply_cmd: Allow or deny effects from commands
 # - apply_all: Allow or deny effects from any source
@@ -59,6 +60,7 @@ effects:
     arrow: true
     dispenser: true
     drink: true
+    brew: true
 
 ... all effects in the plugin config
 ```
