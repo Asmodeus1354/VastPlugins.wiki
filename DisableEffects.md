@@ -6,10 +6,10 @@ Enhance your Minecraft server with robust teleportation controls and protection 
 > Reloading the plugin
 
 **/de add \<potion effect\> \<value\>**
-> Use this to add missing potion effects easily.
+> Use this to add missing potion effects easily. You can use wildcards ("*")!
 
 **/de switch \<potion effect\> \<value name\> \<value\>**
-> Modify existing potion values effortlessly.
+> Modify existing potion values effortlessly. You can use wildcards ("*")!
 
 - _Potion Effect: The name of the effect (e.g., "SPEED")._
 - _Value Name: The property you want to change (e.g., "splash")._
