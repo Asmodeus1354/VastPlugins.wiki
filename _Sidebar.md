@@ -17,6 +17,7 @@
 
 ### [DisableEffects](https://github.com/Asmodeus1354/VastPlugins/wiki/DisableEffects)
 * [Description](https://github.com/Asmodeus1354/VastPlugins/wiki/DisableEffects#description)
+* [Commands](https://github.com/Asmodeus1354/VastPlugins/wiki/DisableEffects#commands)
 * [Configuration](https://github.com/Asmodeus1354/VastPlugins/wiki/DisableEffects#configuration)
 * [Installation](https://github.com/Asmodeus1354/VastPlugins/wiki/DisableEffects#installation)
 * [FAQ](https://github.com/Asmodeus1354/VastPlugins/wiki/DisableEffects#faq)
