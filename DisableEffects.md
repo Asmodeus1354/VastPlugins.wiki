@@ -12,8 +12,11 @@ Enhance your Minecraft server with robust teleportation controls and protection 
 > Modify existing potion values effortlessly.
 
 _- Potion Effect: The name of the effect (e.g., "SPEED")._
+
 _- Value Name: The property you want to change (e.g., "splash")._
+
 _- Value: Set it to "true" or "false" to enable or disable the property._
+
 
 ***
 # Configuration
