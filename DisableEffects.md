@@ -5,10 +5,10 @@ Enhance your Minecraft server with robust teleportation controls and protection 
 **/de reload**
 > Reloading the plugin
 
-**/de add <potion effect> <value>**
+**/de add \<potion effect\> \<value\>**
 > Use this to add missing potion effects easily.
 
-**/de switch <potion effect> <value name> <value>**
+**/de switch \<potion effect\> \<value name\> \<value\>**
 > Modify existing potion values effortlessly.
 
 - _Potion Effect: The name of the effect (e.g., "SPEED")._
