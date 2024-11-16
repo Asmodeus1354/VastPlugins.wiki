@@ -16,7 +16,7 @@ Command Details:
 - Value Name: The property you want to change (e.g., "splash").
 - Value: Set it to "true" or "false" to enable or disable the property.
 
-
+***
 # Configuration
 Configuring restrictions and permissions for teleport actions
 
