@@ -8,7 +8,7 @@ This wiki is the central hub for all documentation related to our Minecraft plug
   Lightweight plugin lets you modify player teleport 【[ᴅᴏᴡɴʟᴏᴀᴅ](https://www.spigotmc.org/resources/advancedteleport.120417/)】
 
 - **[AdvancedCommands](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedPlugins)**  
-  A lightweight plugin designed to execute commands after specific conditions. 【[ᴅᴏᴡɴʟᴏᴀᴅ](https://www.spigotmc.org/resources/advancedteleport.120417/)】
+  A lightweight plugin designed to execute commands after specific conditions. 【[ᴅᴏᴡɴʟᴏᴀᴅ](https://builtbybit.com/resources/advancedcommands.55561)】
 
 - **[DisableCraftingRecipe](https://github.com/Asmodeus1354/VastPlugins/wiki/DisableCraftingRecipe)**  
   Lightweight plugin disabling crafting recipes 【[ᴅᴏᴡɴʟᴏᴀᴅ](https://www.spigotmc.org/resources/disablecraftingrecipe.119563/)】
@@ -16,8 +16,8 @@ This wiki is the central hub for all documentation related to our Minecraft plug
 - **[DisableEffects](https://github.com/Asmodeus1354/VastPlugins/wiki/DisableEffects)**  
   Disables potions tipped arrows, and effect commands; highly customizable and lightweight. 【[ᴅᴏᴡɴʟᴏᴀᴅ](https://www.spigotmc.org/resources/disable-effects.119017/)】
 
-- **[AdvancedCommands](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedCommands)**  
-  A lightweight plugin designed to execute commands after specific conditions. 【[ᴅᴏᴡɴʟᴏᴀᴅ](https://www.spigotmc.org/resources/AdvancedCommands.119017/)】
+- **[HeartWheels](https://github.com/Asmodeus1354/VastPlugins/wiki/HeartWheels)**  
+  Rerolling Hearts with crafted items. Lightweight and easy to use!  【[ᴅᴏᴡɴʟᴏᴀᴅ](https://builtbybit.com/resources/heartwheel-plugin.48868/)】
 
 - **[Bliss SMP Addon](https://github.com/Asmodeus1354/VastPlugins/wiki/Bliss-SMP-Addon)**  
   A Fanmade Bliss SMP plugin that works! 【[ᴅᴏᴡɴʟᴏᴀᴅ ғʀᴇᴇ](https://www.spigotmc.org/resources/bliss-smp-plugin-spigot-paper.113775/)】【[ᴅᴏᴡɴʟᴏᴀᴅ ᴘʀᴇᴍɪᴜᴍ](https://builtbybit.com/resources/premium-bliss-smp-addon-config.41609/)】
