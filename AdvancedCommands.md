@@ -81,11 +81,10 @@ Alternatively, you can stop the server and start it again manually.
 # Command Documentation
 
 ### `/ac runlater`
-
-**Description**: Executes a command when a player is online with customizable options.
+> Executes a command when a player is online with customizable options.
 
 **Arguments**
-- **`-c <command>`**  
+**`-c <command>`**  
 > The command to execute.  
   - Must be the last argument.  
   - Placeholders:  
