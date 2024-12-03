@@ -16,7 +16,7 @@ This wiki is the central hub for all documentation related to our Minecraft plug
 - **[DisableEffects](https://github.com/Asmodeus1354/VastPlugins/wiki/DisableEffects)**  
   Disables potions tipped arrows, and effect commands; highly customizable and lightweight. 【[ᴅᴏᴡɴʟᴏᴀᴅ](https://www.spigotmc.org/resources/disable-effects.119017/)】
 
-- **[HeartWheels](https://github.com/Asmodeus1354/VastPlugins/wiki/HeartWheels)**  
+- **[HeartWheel](https://github.com/Asmodeus1354/VastPlugins/wiki/HeartWheel)**  
   Rerolling Hearts with crafted items. Lightweight and easy to use!  【[ᴅᴏᴡɴʟᴏᴀᴅ](https://builtbybit.com/resources/heartwheel-plugin.48868/)】
 
 - **[Bliss SMP Addon](https://github.com/Asmodeus1354/VastPlugins/wiki/Bliss-SMP-Addon)**  
