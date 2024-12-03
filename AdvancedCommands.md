@@ -86,7 +86,7 @@ Alternatively, you can stop the server and start it again manually.
 
 **Arguments**
 - **`-c <command>`**  
-  The command to execute.  
+> The command to execute.  
   - Must be the last argument.  
   - Placeholders:  
     - `%player%`: Replaces with the player's name.  
@@ -94,32 +94,32 @@ Alternatively, you can stop the server and start it again manually.
     - `%coords%`: Replaces with the player's coordinates (`<x> <y> <z>`).  
 
 - **`-p <player | *>`**  
-  Determines the player(s) for whom the command runs.  
+>  Determines the player(s) for whom the command runs.  
   - `*`: Targets all players who have ever been online.
 
 - **`-perm "<permission node>"`**  
-  Runs the command only if the player has the specified permission.
+>  Runs the command only if the player has the specified permission.
 
 - **`-d <time in seconds>`**  
-  Delay in seconds before the command executes after the player joins the server.
+>  Delay in seconds before the command executes after the player joins the server.
 
 - **`-a <number>`**  
-  The number of times the command should run.
+>  The number of times the command should run.
 
 - **`-e <true|false>`**  
-  Defines behavior when using `-a`.  
+>  Defines behavior when using `-a`.  
   - `true`: Runs once every time the player comes online.  
   - `false`: Runs the command the specified number of times with the `-d` delay. Default: `false`.
 
 - **`-r <true|false>`**  
-  Replaces an existing RunLater command for the player if a similar one exists.  
+>  Replaces an existing RunLater command for the player if a similar one exists.  
   - Default: `false`.
 
 - **`-w <world_name>`**  
-  Runs the command only if the player is in the specified world.
+>  Runs the command only if the player is in the specified world.
 
 - **`-m <message>`**  
-  Sends a message to the player.  
+>  Sends a message to the player.  
   - Placeholders:  
     - `%player%`: Replaces with the player's name.  
     - `%world%`: Replaces with the player's current world.  
@@ -127,18 +127,15 @@ Alternatively, you can stop the server and start it again manually.
     - `%papi_<placeholder>`: Uses a PlaceholderAPI placeholder.
 
 ### `/ac show <player>`
-
-**Description**: Displays all RunLater commands queued for a specific player.
+> Displays all RunLater commands queued for a specific player.
 
 ### `/ac delete <player> <line>`
-
-**Description**: Deletes RunLater commands.  
+> Deletes RunLater commands.  
 - If `<line>` is empty, deletes all commands for the player.  
 - If `<line>` is specified, deletes only the command at that line (refer to `/ac show`).
 
 ### `/ac edit <player> <line>`
-
-**Description**: Edits a specific RunLater command for the player.  
+> Edits a specific RunLater command for the player.  
 - Modifies the command at the specified line.
 
 ***
