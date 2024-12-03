@@ -7,6 +7,9 @@ This wiki is the central hub for all documentation related to our Minecraft plug
 - **[AdvancedTeleport](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedTeleport)**  
   Lightweight plugin lets you modify player teleport 【[ᴅᴏᴡɴʟᴏᴀᴅ](https://www.spigotmc.org/resources/advancedteleport.120417/)】
 
+- **[AdvancedCommands](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedPlugins)**  
+  A lightweight plugin designed to execute commands after specific conditions. 【[ᴅᴏᴡɴʟᴏᴀᴅ](https://www.spigotmc.org/resources/advancedteleport.120417/)】
+
 - **[DisableCraftingRecipe](https://github.com/Asmodeus1354/VastPlugins/wiki/DisableCraftingRecipe)**  
   Lightweight plugin disabling crafting recipes 【[ᴅᴏᴡɴʟᴏᴀᴅ](https://www.spigotmc.org/resources/disablecraftingrecipe.119563/)】
 
