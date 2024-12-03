@@ -1,4 +1,4 @@
-[![VAST Logo](https://media.discordapp.net/attachments/1252784252085604352/1301610904118497411/logo_klein.png?ex=67251b1e&is=6723c99e&hm=6ffff6a616dea725f229e70036e4563307f6c2fefa9311ebbab8f9e48d923fe6&=&format=webp&quality=lossless&width=110&height=112)](https://discord.gg/gx2Y79wQk4)
+[![VAST Logo](https://cdn.discordapp.com/attachments/1258814405685022752/1313471177842233456/logo_nice.png?ex=675040db&is=674eef5b&hm=a910f7fbc7eaddf2080218af070c67035bb4016b048d1d89902ca1f540aaf019&))](https://discord.gg/gx2Y79wQk4)
 ## | [Home](https://github.com/Asmodeus1354/VastPlugins/wiki)
 ## | [Discord](https://discord.gg/gx2Y79wQk4)
 ***
@@ -8,6 +8,13 @@
 * [Configuration](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedTeleport#configuration)
 * [Installation](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedTeleport#installation)
 * [FAQ](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedTeleport#faq)
+
+### [AdvancedCommands](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedCommands)
+* [Description](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedCommands#description)
+* [Configuration](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedCommands#configuration)
+* [Installation](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedCommands#installation)
+* [Command Documentation](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedCommands#command-documentation)
+* [FAQ](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedCommands#faq)
 
 ### [DisableCraftingRecipe](https://github.com/Asmodeus1354/VastPlugins/wiki/DisableCraftingRecipe)
 * [Description](https://github.com/Asmodeus1354/VastPlugins/wiki/DisableCraftingRecipe#description)
