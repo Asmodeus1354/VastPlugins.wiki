@@ -84,6 +84,7 @@ Alternatively, you can stop the server and start it again manually.
 > Executes a command when a player is online with customizable options.
 
 **Arguments**
+
 **`-c <command>`**  
 > The command to execute.  
   - Must be the last argument.  
@@ -92,32 +93,32 @@ Alternatively, you can stop the server and start it again manually.
     - `%world%`: Replaces with the player's current world.  
     - `%coords%`: Replaces with the player's coordinates (`<x> <y> <z>`).  
 
-- **`-p <player | *>`**  
+**`-p <player | *>`**  
 >  Determines the player(s) for whom the command runs.  
   - `*`: Targets all players who have ever been online.
 
-- **`-perm "<permission node>"`**  
+**`-perm "<permission node>"`**  
 >  Runs the command only if the player has the specified permission.
 
-- **`-d <time in seconds>`**  
+**`-d <time in seconds>`**  
 >  Delay in seconds before the command executes after the player joins the server.
 
-- **`-a <number>`**  
+**`-a <number>`**  
 >  The number of times the command should run.
 
-- **`-e <true|false>`**  
+**`-e <true|false>`**  
 >  Defines behavior when using `-a`.  
   - `true`: Runs once every time the player comes online.  
   - `false`: Runs the command the specified number of times with the `-d` delay. Default: `false`.
 
-- **`-r <true|false>`**  
+**`-r <true|false>`**  
 >  Replaces an existing RunLater command for the player if a similar one exists.  
   - Default: `false`.
 
-- **`-w <world_name>`**  
+**`-w <world_name>`**  
 >  Runs the command only if the player is in the specified world.
 
-- **`-m <message>`**  
+**`-m <message>`**  
 >  Sends a message to the player.  
   - Placeholders:  
     - `%player%`: Replaces with the player's name.  
