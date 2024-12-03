@@ -9,30 +9,28 @@
 > Automatically drops when a player dies. Custom Cooldown: 300 seconds.
 
 ### **Heart-Changer Item**
-- **Effect**: Changes the health of the player it hits to a random value between **1 and 20 hearts**.
+> Changes the health of the player it hits to a random value between **1 and 20 hearts**.
 
 ### **Scythe of Randomness**
-- **Effect**: Re-rolls the health of a player to a random value between **1 and 20 hearts**.
+> Re-rolls the health of a player to a random value between **1 and 20 hearts**.
 
 ### **Heart of Revival**
-- **Effect**: Revives a player who has lost all their hearts and **unbans them** if banned due to heart loss.  
-- **Special Properties**: Unbreakable and fire-resistant.
+> Revives a player who has lost all their hearts and **unbans them** if banned due to heart loss. Unbreakable and fire-resistant.
 
 ### **Crafting Recipes**
-
-The plugin includes custom crafting recipes for these items using unique combinations of materials and existing game items:
+> The plugin includes custom crafting recipes for these items using unique combinations of materials and existing game items:
 
 - **Wheel Item**:  
-  Crafted using **Drop Items** and **Diamonds**.
+> Crafted using **Drop Items** and **Diamonds**.
 
 - **Scythe of Randomness**:  
-  Requires **Nether Ingots** and **Wheel Items**.
+> Requires **Nether Ingots** and **Wheel Items**.
 
 - **Heart-Changer Item**:  
-  Crafted similarly to the Scythe but with different ingredients.
+> Crafted similarly to the Scythe but with different ingredients.
 
 - **Heart of Revival**:  
-  Crafted with **Diamonds** and a **Nether Star**.
+> Crafted with **Diamonds** and a **Nether Star**.
 ***
 # Configuration
 <füge ich ein>
