@@ -29,6 +29,12 @@
 * [Installation](https://github.com/Asmodeus1354/VastPlugins/wiki/DisableEffects#installation)
 * [FAQ](https://github.com/Asmodeus1354/VastPlugins/wiki/DisableEffects#faq)
 
+### [HeartWheel](https://github.com/Asmodeus1354/VastPlugins/wiki/HeartWheel)
+* [Description](https://github.com/Asmodeus1354/VastPlugins/wiki/HeartWheel#description)
+* [Configuration](https://github.com/Asmodeus1354/VastPlugins/wiki/HeartWheel#configuration)
+* [Installation](https://github.com/Asmodeus1354/VastPlugins/wiki/HeartWheel#installation)
+* [FAQ](https://github.com/Asmodeus1354/VastPlugins/wiki/HeartWheel#faq)
+
 ### [Bliss SMP Addon](https://github.com/Asmodeus1354/VastPlugins/wiki/Bliss-SMP-Addon)
 * [Description](https://github.com/Asmodeus1354/VastPlugins/wiki/Bliss-SMP-Addon#description)
 * [Configuration](https://github.com/Asmodeus1354/VastPlugins/wiki/Bliss-SMP-Addon#configuration)
