@@ -1,4 +1,4 @@
-[![VAST Logo](https://cdn.discordapp.com/attachments/1258814405685022752/1313471177842233456/logo_nice.png?ex=675040db&is=674eef5b&hm=a910f7fbc7eaddf2080218af070c67035bb4016b048d1d89902ca1f540aaf019&))](https://discord.gg/gx2Y79wQk4)
+[![VAST Logo](https://media.discordapp.net/attachments/1258814405685022752/1313471888189689886/logo_klein.png?ex=67504185&is=674ef005&hm=4f315965189d47e93d8837fc03672fff7833c60411e4d3f5ac3f2324e1056449&=&format=webp&quality=lossless&width=110&height=112)](https://discord.gg/gx2Y79wQk4)
 ## | [Home](https://github.com/Asmodeus1354/VastPlugins/wiki)
 ## | [Discord](https://discord.gg/gx2Y79wQk4)
 ***
