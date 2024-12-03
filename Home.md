@@ -27,10 +27,11 @@ This wiki is the central hub for all documentation related to our Minecraft plug
 ***
 
 ## Important Links
-[Discord](https://discord.com/invite/gx2Y79wQk4)
+### [Discord](https://discord.com/invite/gx2Y79wQk4)
 > Here you can open tickets, join our minecraft servers or suggest new things!
 
-[BuiltByBit](https://builtbybit.com/members/profsheep.486854/)
+### [BuiltByBit](https://builtbybit.com/members/profsheep.486854/)
+> Most of our Plugins. Thank you for being so supportive!
 
 ***
 ## Getting Started
