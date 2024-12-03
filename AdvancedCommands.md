@@ -80,11 +80,11 @@ Alternatively, you can stop the server and start it again manually.
 ***
 # Command Documentation
 
-## `/ac runlater`
+### `/ac runlater`
 
 **Description**: Executes a command when a player is online with customizable options.
 
-### Arguments
+**Arguments**
 - **`-c <command>`**  
   The command to execute.  
   - Must be the last argument.  
@@ -92,7 +92,6 @@ Alternatively, you can stop the server and start it again manually.
     - `%player%`: Replaces with the player's name.  
     - `%world%`: Replaces with the player's current world.  
     - `%coords%`: Replaces with the player's coordinates (`<x> <y> <z>`).  
-    - `%papi_<placeholder>`: Uses a PlaceholderAPI placeholder.
 
 - **`-p <player | *>`**  
   Determines the player(s) for whom the command runs.  
@@ -127,21 +126,15 @@ Alternatively, you can stop the server and start it again manually.
     - `%coords%`: Replaces with the player's coordinates (`<x> <y> <z>`).  
     - `%papi_<placeholder>`: Uses a PlaceholderAPI placeholder.
 
----
-
-## `/ac show <player>`
+### `/ac show <player>`
 
 **Description**: Displays all RunLater commands queued for a specific player.
 
----
-
-## `/ac delete <player> <line>`
+### `/ac delete <player> <line>`
 
 **Description**: Deletes RunLater commands.  
 - If `<line>` is empty, deletes all commands for the player.  
 - If `<line>` is specified, deletes only the command at that line (refer to `/ac show`).
-
----
 
 ## `/ac edit <player> <line>`
 
