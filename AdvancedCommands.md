@@ -136,7 +136,7 @@ Alternatively, you can stop the server and start it again manually.
 - If `<line>` is empty, deletes all commands for the player.  
 - If `<line>` is specified, deletes only the command at that line (refer to `/ac show`).
 
-## `/ac edit <player> <line>`
+### `/ac edit <player> <line>`
 
 **Description**: Edits a specific RunLater command for the player.  
 - Modifies the command at the specified line.
