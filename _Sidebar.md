@@ -3,6 +3,13 @@
 ## | [Discord](https://discord.gg/gx2Y79wQk4)
 ***
 ## | [Plugins](https://github.com/Asmodeus1354/VastPlugins/wiki#available-plugins)
+### [AdvancedMarks](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedMarks)
+* [Description](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedMarks#description)
+* [Configuration](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedMarks#configuration)
+* [Installation](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedMarks#installation)
+* [Command Documentation](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedMarks#command-documentation)
+* [FAQ](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedMarks#faq)
+
 ### [AdvancedTeleport](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedTeleport)
 * [Description](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedTeleport#description)
 * [Configuration](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedTeleport#configuration)
