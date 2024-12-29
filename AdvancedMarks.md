@@ -282,114 +282,84 @@ To successfully install the **AdvancedMarks** plugin, follow these steps:
   - [[Default file](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedMarks#configuration)](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedMarks#configuration)
 
 ***
+Here is the updated command documentation with actual examples and the usage section removed:
+
+---
+
 # Command Documentation
 
 ### `/am marks`
 > Displays the current marks of the player using this command.  
-- **Usage**: `/am marks`  
 - **Permission**: `advancedmarks.command.mark`  
-- **Example**: `/am marks` – *Shows your current marks.*
+- **Example**: `/am marks` – *Shows your current marks, e.g., "You have 10 marks!"*
 
 ---
 
 ### `/am reload`
 > Reloads the plugin configuration.  
-- **Usage**: `/am reload`  
 - **Permission**: `advancedmarks.command.reload`  
-- **Example**: `/am reload` – *Reloads the plugin configuration.*
-
----
+- **Example**: `/am reload` – *Reloads the plugin configuration, e.g., "Configuration reloaded!"*
 
 ### `/am help`
 > Shows a list of available commands and their descriptions.  
-- **Usage**: `/am help`  
-- **Example**: `/am help` – *Displays this help message.*
-
----
+- **Example**: `/am help` – *Displays this help message with all available commands.*
 
 ### `/am info`
 > Displays information from the plugin configuration.  
-- **Usage**: `/am info`  
-- **Example**: `/am info` – *Shows information text from the config.*
+- **Example**: `/am info` – *Shows info text from the config, e.g., "AdvancedMarks v1.0 - Enjoy marking players!"*
 
----
 
 ### `/am banlist`
 > Displays a list of banned players.  
-- **Usage**: `/am banlist`  
-- **Example**: `/am banlist` – *Lists banned players.*
+- **Example**: `/am banlist` – *Lists banned players, e.g., "Player1, Player2"*
 
----
 
 ### `/am ban <player>`
 > Bans a player and adds them to the banlist.  
-- **Usage**: `/am ban <player>`  
 - **Permission**: `advancedmarks.command.ban`  
-- **Example**: `/am ban <player>` – *Bans a specific player.*
+- **Example**: `/am ban player123` – *Bans player123 and adds them to the banlist.*
 
----
 
 ### `/am unban <player>`
 > Unbans a player and removes them from the banlist.  
-- **Usage**: `/am unban <player>`  
 - **Permission**: `advancedmarks.command.unban`  
-- **Example**: `/am unban <player>` – *Unbans a specific player.*
+- **Example**: `/am unban player123` – *Unbans player123 and removes them from the banlist.*
 
----
 
 ### `/am reset <player>`
 > Resets the marks for a specific player.  
-- **Usage**: `/am reset <player>`  
 - **Permission**: `advancedmarks.command.reset`  
-- **Example**: `/am reset <player>` – *Resets the mark for a player.*
-
----
+- **Example**: `/am reset player123` – *Resets the mark for player123, e.g., "The mark key for player123 has been reset to 0!"*
 
 ### `/am marks <player>`
 > Shows the marks of a specific player.  
-- **Usage**: `/am marks <player>`  
 - **Permission**: `advancedmarks.command.marks`  
-- **Example**: `/am marks <player>` – *Shows the marks for a specific player.*
-
----
+- **Example**: `/am marks player123` – *Shows the marks for player123, e.g., "player123 has 5 marks!"*
 
 ### `/am add <player> <amount>`
 > Adds a specified amount of marks to a player.  
-- **Usage**: `/am add <player> <amount>`  
 - **Permission**: `advancedmarks.command.add`  
-- **Example**: `/am add <player> <amount>` – *Adds marks to a player.*
-
----
+- **Example**: `/am add player123 10` – *Adds 10 marks to player123, e.g., "player123 now has 15 marks!"*
 
 ### `/am give <player> <amount>`
 > Gives a player the specified amount of mark items.  
-- **Usage**: `/am give <player> <amount>`  
 - **Permission**: `advancedmarks.command.give`  
-- **Example**: `/am give <player> <amount>` – *Gives a specified amount of mark items to a player.*
-
----
+- **Example**: `/am give player123 5` – *Gives 5 mark items to player123, e.g., "player123 has been given 5 mark items!"*
 
 ### `/am remove <player> <amount>`
 > Removes a specified amount of marks from a player.  
-- **Usage**: `/am remove <player> <amount>`  
 - **Permission**: `advancedmarks.command.remove`  
-- **Example**: `/am remove <player> <amount>` – *Removes marks from a player.*
-
----
+- **Example**: `/am remove player123 3` – *Removes 3 marks from player123, e.g., "player123 now has 12 marks!"*
 
 ### `/am set <player> <amount>`
 > Sets the marks of a specific player to a specified amount.  
-- **Usage**: `/am set <player> <amount>`  
 - **Permission**: `advancedmarks.command.set`  
-- **Example**: `/am set <player> <amount>` – *Sets the mark for a player.*
-
----
+- **Example**: `/am set player123 20` – *Sets the marks for player123 to 20, e.g., "The mark key for player123 has been set to 20!"*
 
 ### `/am withdraw <amount>`
 > Withdraws marks and drops mark items.  
-- **Usage**: `/am withdraw <amount>`  
 - **Permission**: `advancedmarks.command.withdraw`  
-- **Example**: `/am withdraw <amount>` – *Withdraws a specified amount of marks and drops mark items.*
+- **Example**: `/am withdraw 5` – *Withdraws 5 marks and drops 5 mark items, e.g., "You have withdrawn 5 marks!"*
 
 ***
 
