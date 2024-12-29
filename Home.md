@@ -26,7 +26,7 @@ This wiki is the central hub for all documentation related to our Minecraft plug
   Combine Swords with Trims to unlock special weapons with magical abilities (with textures) 【[ᴅᴏᴡɴʟᴏᴀᴅ](https://www.spigotmc.org/resources/trim-smp-plugin-adapted-by-profsheep.115223/)】
 
 - **[AdvancedMarks](https://github.com/Asmodeus1354/VastPlugins/wiki/AdvancedMarks)**  
-  Marks System: Earn and lose marks with deaths, fully customizable effects and numbers! 【[ᴅᴏᴡɴʟᴏᴀᴅ ғʀᴇᴇ](https://www.spigotmc.org/resources/advancedmarks.121576/)】【[ᴅᴏᴡɴʟᴏᴀᴅ ᴘʀᴇᴍɪᴜᴍ](https://builtbybit.com/resources/advancedmarks.56800/)】
+  Earn and lose marks with deaths, fully customizable effects and numbers! 【[ᴅᴏᴡɴʟᴏᴀᴅ ғʀᴇᴇ](https://www.spigotmc.org/resources/advancedmarks.121576/)】【[ᴅᴏᴡɴʟᴏᴀᴅ ᴘʀᴇᴍɪᴜᴍ](https://builtbybit.com/resources/advancedmarks.56800/)】
 ***
 
 ## Important Links
