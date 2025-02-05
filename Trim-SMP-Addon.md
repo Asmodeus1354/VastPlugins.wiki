@@ -8,7 +8,7 @@ The Trim SMP Plugin Addon introduces unique custom swords with powerful abilitie
 
 ### **Coast**
 - Effect: Grants the player **Speed III** for **10 seconds**.
-> Cooldown: **30 seconds**.
+- Cooldown: **30 seconds**.
 
 ### **Eye**
 - Effect: Marks a target as **"spotted"**, causing them to **glow for 10 seconds**.
