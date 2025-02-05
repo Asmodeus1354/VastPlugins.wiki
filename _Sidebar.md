@@ -52,6 +52,7 @@
 
 ### [Trim SMP Addon](https://github.com/Asmodeus1354/VastPlugins/wiki/Trim-SMP-Addon)
 * [Description](https://github.com/Asmodeus1354/VastPlugins/wiki/Trim-SMP-Addon#description)
+* [Abilities](https://github.com/Asmodeus1354/VastPlugins/wiki/Trim-SMP-Addon#trim-sword-abilities)
 * [Configuration](https://github.com/Asmodeus1354/VastPlugins/wiki/Trim-SMP-Addon#configuration)
 * [Installation](https://github.com/Asmodeus1354/VastPlugins/wiki/Trim-SMP-Addon#installation)
 * [FAQ](https://github.com/Asmodeus1354/VastPlugins/wiki/Trim-SMP-Addon#faq)
