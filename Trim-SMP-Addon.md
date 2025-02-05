@@ -4,6 +4,73 @@ The Trim SMP Plugin Addon introduces unique custom swords with powerful abilitie
 
 ***
 
+# Trim Sword Abilities
+
+### **Coast**
+- Effect: Grants the player **Speed III** for **10 seconds**.
+- Cooldown: **30 seconds**.
+
+### **Eye**
+- Effect: Marks a target as **"spotted"**, causing them to **glow for 10 seconds**.
+- Additional Effects: Makes the target **jump up, then drop down**.
+- Cooldown: **60 seconds**.
+
+### **Host**
+- Effect: Launches a **Tornado Blade** that damages nearby mobs.
+- Cooldown: **30 seconds**.
+
+### **Dune**
+- Effect: Removes **hunger** and applies **Saturation** for **10 seconds**.
+- Cooldown: **30 seconds**.
+
+### **Raiser**
+- Effect: **Dashes** the player forward.
+- Cooldown: **10 seconds**.
+
+### **Rib**
+- Effect: Grants **20% increased damage** and **Fire Resistance** for **10 seconds**.
+- Cooldown: **60 seconds**.
+
+### **Shaper**
+- Effect: Grants **Invisibility** for **10 seconds**.
+- Cooldown: **60 seconds**.
+
+### **Vex**
+- Effect: **Teleports** the player to their cursor location (max **20 block range**).
+- Cooldown: **60 seconds**.
+
+### **Snout**
+- Effect: Spawns **two Piglin Brutes**.
+- Cooldown: **120 seconds**.
+
+### **Wayfinder**
+- Effect: Summons a **lightning bolt** within a **10-block radius**.
+- Cooldown: **120 seconds**.
+
+### **Sentry**
+- Effect: Reduces **damage taken by 50%** for **10 seconds**.
+- Cooldown: **60 seconds**.
+
+### **Silence**
+- Effect: Causes the player to **jump**, and upon impact, applies **Darkness** to all players within **20 blocks**.
+- Cooldown: **60 seconds**.
+
+### **Wild**
+- Effect: Applies **Glow** and **Strength I** for **10 seconds**.
+- Cooldown: **60 seconds**.
+
+### **Ward**
+- Effect: Grants **Strength I, Speed I, and Glow** for **10 seconds**.
+- Cooldown: **60 seconds**.
+
+### **Tide**
+- Effect: Causes the player to **jump** and grants **Night Vision II (10s)** and **Dolphin's Grace II (20s)**.
+- Cooldown: **60 seconds**.
+
+### **Spire**
+- Effect: Launches an **arrow** that flies toward a target, dealing **damage** and applying **burn effects** to nearby mobs.
+- Cooldown: Not specified.
+
 # Configuration
 To modify the configuration of a trim, please refer to the [ExecutableItems wiki](https://docs.ssomar.com/executableitems/information-ei). Alternatively, you can join our [Discord server](https://discord.gg/gx2Y79wQk4) for assistance, and our team will be happy to help you.
 
