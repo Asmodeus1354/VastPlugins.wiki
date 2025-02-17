@@ -55,7 +55,7 @@ To successfully install the Bliss SMP premium addon, follow these steps:
 
 ## Step 1: **Download the Addons:**
    - Download the Bliss SMP Premium Addon from the following link: [Bliss SMP Premium Plugin](https://builtbybit.com/resources/premium-bliss-smp-addon-config.41609/).
-   - Download the Executable Items Plugin from this link: [Executable Items Plugin](https://www.spigotmc.org/resources/⚔%EF%B8%8F-executableitems-⭐-custom-tools-weapons-armor-set-potions-mmo-items-vouchers-cosmetics-⭐.83070/). Make sure to use Version 4.4.
+   - Download the Executable Items Plugin from this link: [Executable Items Plugin](https://www.spigotmc.org/resources/⚔%EF%B8%8F-executableitems-⭐-custom-tools-weapons-armor-set-potions-mmo-items-vouchers-cosmetics-⭐.83070/).
 
 ## Step 2: **Place the Executable Items Plugin:**
    - Move the Executable Items .jar file into your server's `plugins` folder.
